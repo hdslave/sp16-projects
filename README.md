@@ -1,0 +1,37 @@
+# SP-16 Projects
+
+A directory of software for the Pioneer DJ TORAIZ SP-16. Find apps that run on the unit, tools that work with it from a computer, and [plug-ins](PLUGINS.md).
+
+## Apps for the SP-16
+
+These apps launch from a USB stick through the [community boot menu](https://github.com/freesp16/bootmenu). Each project has its own setup instructions.
+
+| Project | What it does | Get it |
+| --- | --- | --- |
+| [freesp16](https://github.com/freesp16/freesp16) | Open-source sampler and groovebox for the SP-16 and Linux. | [Releases](https://github.com/freesp16/freesp16/releases) · [User guide](https://freesp16.github.io/) |
+| [LiveSP16](https://github.com/labestiaroot/livesp16) | Live Sixteen, a freesp16 v2 fork for the SP-16 and Linux. | [Build and install](https://github.com/labestiaroot/livesp16#install-on-the-instrument) |
+| [hdslaveOS-SP16](https://github.com/hdslave/hdslaveOS-SP16) | Standalone sampler and groovebox for the SP-16 and Linux with CLAP instruments and effects, plug-in presets, and audio rendering. | [Releases](https://github.com/hdslave/hdslaveOS-SP16/releases) · [Setup](https://github.com/hdslave/hdslaveOS-SP16#run-on-the-sp-16) |
+| [Track16](https://github.com/oldwired/track16) | Performance player for MOD, S3M, XM, IT, and other tracker modules. Use the pads to mute or loop channels and play module instruments. | [Releases](https://github.com/oldwired/track16/releases) · [Control map](https://oldwired.github.io/track16/) |
+
+## Project tools and emulators
+
+| Project | What it does |
+| --- | --- |
+| [Strands](https://github.com/ezoray/Strands) | Turns a song or its stems into a `.tpkg` project for the SP-16 and DJS-1000. |
+| [DJS-TSP Project Creator](https://www.pioneerdj.com/en/product/software-interfaces/djs-tsp-project-creator/) | Pioneer DJ's Mac and Windows editor for SP-16 and DJS-1000 projects and scenes. |
+| [SP16 Emulator](https://github.com/noturderek/sp16-emulator) | Emulates the SP-16 on Apple silicon Macs and runs the stock software. |
+| [DJS-1000 and SP-16 Emulator](https://github.com/commit-collective/djs1000-emulator) | Runs the stock application from either instrument on Linux or Windows through WSL2, with a virtual panel and automated UI tests. |
+
+## Developer tools
+
+- **Community boot menu.** The launcher for community apps and the stock software on the SP-16 and DJS-1000. [Repository](https://github.com/freesp16/bootmenu) · [Releases](https://github.com/freesp16/bootmenu/releases)
+- **JUCE app template.** A starter app with audio, MIDI, panel controls, and OpenGL ES rendering on the SP-16. [Repository](https://github.com/freesp16/juce-app-template)
+- **sp16plugins.** An app-neutral CLAP specification, starter plug-in, and conformance kit for the SP-16. [Repository](https://github.com/hdslave/sp16plugins)
+
+## Earlier projects
+
+- **hdslaveOS-16.** The freesp16 fork that preceded hdslaveOS-SP16. [Repository](https://github.com/hdslave/hdslaveOS-16)
+
+## Add a project
+
+Open an issue or send a pull request with the project's public link, what it does, and where it runs. For a plug-in, include the format and the SP-16 host or desktop DAW it uses, plus a release or build link. [Open an issue](https://github.com/hdslave/sp16-projects/issues/new) · [Plug-in index](PLUGINS.md)
