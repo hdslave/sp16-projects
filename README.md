@@ -29,10 +29,6 @@ These apps launch from a USB stick through the [community boot menu](https://git
 - **JUCE app template.** A starter app with audio, MIDI, panel controls, and OpenGL ES rendering on the SP-16. [Repository](https://github.com/freesp16/juce-app-template)
 - **sp16plugins.** An app-neutral CLAP specification, starter plug-in, and conformance kit for the SP-16. [Repository](https://github.com/hdslave/sp16plugins)
 
-## Earlier projects
-
-- **hdslaveOS-16.** The freesp16 fork that preceded hdslaveOS-SP16. [Repository](https://github.com/hdslave/hdslaveOS-16)
-
 ## Add a project
 
 Open an issue or send a pull request with the project's public link, what it does, and where it runs. For a plug-in, include the format and the SP-16 host or desktop DAW it uses, plus a release or build link. [Open an issue](https://github.com/hdslave/sp16-projects/issues/new) · [Plug-in index](PLUGINS.md)
