@@ -20,7 +20,8 @@ These apps launch from a USB stick through the [community boot menu](https://git
 | [Strands](https://github.com/ezoray/Strands) | Turns a song or its stems into a `.tpkg` project for the SP-16 and DJS-1000. |
 | [DJS-TSP Project Creator](https://www.pioneerdj.com/en/product/software-interfaces/djs-tsp-project-creator/) | Pioneer DJ's Mac and Windows editor for SP-16 and DJS-1000 projects and scenes. |
 | [SP16 Emulator](https://github.com/noturderek/sp16-emulator) | Emulates the SP-16 on Apple silicon Macs and runs the stock software. |
-| [DJS-1000 and SP-16 Emulator](https://github.com/commit-collective/djs1000-emulator) | Runs the stock application from either instrument on Linux or Windows through WSL2, with a virtual panel and automated UI tests. |
+| [DJS-1000 emulator](https://github.com/commit-collective/djs1000-emulator) | Runs the stock DJS-1000 and TORAIZ SP-16 applications with a virtual panel and scripted testing. The Linux backend runs natively on Linux, in WSL2 on Windows, or in a Lima VM on Apple Silicon. |
+| [Deckbench](https://github.com/commit-collective/deckbench) | Pro DJ Link test bench with simulated decks and a mixer. Use it to test SP-16 tempo sync with virtual CDJs and run repeatable scenarios. |
 
 ## Developer tools
 
