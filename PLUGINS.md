@@ -10,7 +10,7 @@ These are 32-bit ARM CLAP plug-ins by hdslave. They come with the hdslaveOS-SP16
 | --- | --- | --- |
 | [Anvil](https://github.com/hdslave/hdslave-Anvil-Synth) | Analog-style percussion synth with an eight-step sequencer. | [0.11.1](https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/v0.11.1) |
 | [Cortex Filter](https://github.com/hdslave/hdslave-Cortex-Filter) | Stereo filter effect that morphs between the corners of a three-dimensional filter cube. | [0.3.7](https://github.com/hdslave/hdslave-Cortex-Filter/releases/tag/v0.3.7) |
-| [Reverie](https://github.com/hdslave/hdslave-Reverie-Synth) | Wavetable pad and chord synth with an X/Y motion path. | [0.4.4-sp16.22](https://github.com/hdslave/hdslave-Reverie-Synth/releases/tag/sp16-v0.4.4-sp16.22) |
+| [Reverie](https://github.com/hdslave/hdslave-Reverie-Synth) | Wavetable pad and chord synth with an X/Y motion path. | [0.4.4-sp16.23](https://github.com/hdslave/hdslave-Reverie-Synth/releases/tag/sp16-v0.4.4-sp16.23) |
 | [Slink](https://github.com/hdslave/hdslave-Slink-Synth) | Acid bass synth with a TB-3PO pattern generator, per-step editing and two performance XY pads. | [0.9.20](https://github.com/hdslave/hdslave-Slink-Synth/releases/tag/sp16-v0.9.20) |
 
 ## Desktop plug-ins for controlling the SP-16
