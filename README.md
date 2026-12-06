@@ -2,6 +2,8 @@
 
 A directory of software for the Pioneer DJ TORAIZ SP-16. Find apps that run on the unit, tools that work with it from a computer, and [plug-ins](PLUGINS.md).
 
+**[Set up a USB flash drive for the SP-16](USB-SETUP.md)** — a step-by-step guide to putting the boot menu, community apps and compatible plug-ins on one FAT32 stick.
+
 ## Apps for the SP-16
 
 These apps launch from a USB stick through the [community boot menu](https://github.com/freesp16/bootmenu). freesp16, LiveSP16, and hdslaveOS-SP16 also run on Linux.
