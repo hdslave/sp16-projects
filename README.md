@@ -24,11 +24,13 @@ These CLAP instruments and effects run inside host apps on the unit. Unzip a plu
 | --- | --- | --- | --- |
 | [Anvil](https://github.com/hdslave/hdslave-Anvil-Synth) | hdslave | Analog-style percussion synth with an eight-step sequencer. Bundled with DriftOS. | [Releases](https://github.com/hdslave/hdslave-Anvil-Synth/releases) |
 | [Cortex Filter](https://github.com/hdslave/hdslave-Cortex-Filter) | hdslave | Stereo filter effect that morphs between the corners of a three-dimensional filter cube. Bundled with DriftOS. | [Releases](https://github.com/hdslave/hdslave-Cortex-Filter/releases) |
+| [Macro Osc](https://github.com/nachtaktiv303/macro-osc) | nachtaktiv | Polyphonic macro oscillator — all 24 Mutable Instruments Plaits engines — with a Timbre/Morph touch screen and two envelope attenuverters. | [Releases](https://github.com/nachtaktiv303/macro-osc/releases) |
 | [PRO8](https://github.com/hdslave/PRO8-SP16) | mtzvfilm, SP-16 port by hdslave | Eight-voice analog-style polysynth with an arpeggiator, chorus, delay and reverb, and a touch panel mapped to the six encoders. | [Releases](https://github.com/hdslave/PRO8-SP16/releases) |
 | [Reverie](https://github.com/hdslave/hdslave-Reverie-Synth) | hdslave | Wavetable pad and chord synth with an X/Y motion path. Bundled with DriftOS. | [Releases](https://github.com/hdslave/hdslave-Reverie-Synth/releases) |
 | [SH-1](https://github.com/freesp16/plugin-sh1) | freesp16 | Subtractive synth with one oscillator, sub-oscillator and noise, a four-pole low-pass filter, one envelope and one LFO, played as one voice or four. | [Releases](https://github.com/freesp16/plugin-sh1/releases) |
 | [Slink](https://github.com/hdslave/hdslave-Slink-Synth) | hdslave | Acid bass synth with a TB-3PO pattern generator, step edits saved by seed and two performance XY pads. Bundled with DriftOS. | [Releases](https://github.com/hdslave/hdslave-Slink-Synth/releases) |
 | [Tajfun](https://github.com/crisp909/plugin-tajfun) | crisp909 | Monophonic analog-style synth with two oscillators, a ladder filter, three modulators and three effect slots. | No release yet; build from source |
+| [Vibe Verb](https://github.com/nachtaktiv303/vibe-verb) | nachtaktiv | Stereo FDN hall reverb effect (the reverb from Mutable Vibe / Vibe FX) with a decay-tail screen. | [Releases](https://github.com/nachtaktiv303/vibe-verb/releases) |
 
 ## Project tools and emulators
 
