@@ -2,9 +2,9 @@
 
 [Back to SP-16 Projects](README.md) · [Plug-in index](PLUGINS.md)
 
-Use one FAT32 USB flash drive to launch any of the community apps on the Pioneer DJ TORAIZ SP-16. You can keep
-freesp16, LiveSP16, DriftOS and Track16 together and choose between them in the boot menu. This setup runs
-from the stick; there is no step that flashes or replaces the instrument's stock firmware.
+Use one FAT32 USB flash drive to run freesp16, LiveSP16, DriftOS, Track16 and SP-16 Tracker on the Pioneer DJ
+TORAIZ SP-16. The community boot menu lets you choose between the apps on the stick. The instrument's stock firmware
+stays in place.
 
 ## 1. Prepare the flash drive
 
@@ -18,10 +18,10 @@ Back up any projects, samples and other files on the drive first. **Formatting e
 
 Choose either of these options. Only one file named `autoexec.bin` should be at the root.
 
-- **Starting with DriftOS:** From the [latest DriftOS release](https://github.com/hdslave/DriftOS/releases/latest),
-  download **DriftOS Setup** for macOS, Windows or Linux and let it prepare the drive, or download the stick ZIP
-  (`driftos-<version>-stick.zip`) and extract its **contents** directly to the root of the FAT32 drive. Both give
-  you the VHS boot menu, the app and the bundled plug-ins. You do not need a separate boot menu download.
+- **Starting with DriftOS:** Download the stick ZIP from the
+  [latest DriftOS release](https://github.com/hdslave/DriftOS/releases/latest). On a fresh stick, extract its
+  **contents** to the root of the FAT32 drive to install the VHS boot menu, app and bundled plug-ins. Follow the
+  [DriftOS update guide](https://github.com/hdslave/DriftOS#update-a-stick) for a stick you already use.
 - **Starting with another app:** Download `autoexec.bin` from the
   [community boot menu's latest release](https://github.com/freesp16/bootmenu/releases/latest) and copy it to
   the drive root with that exact filename. Use boot menu 1.3.0 or later for apps that support safe shutdown
@@ -35,6 +35,9 @@ the stick ZIP. See the [boot menu installation instructions](https://github.com/
 the drive. This guide has not been tested with Ember16 boot. To keep the apps below, put EMBER16 on a separate
 drive and follow the [EMBER16 install guide](https://ember16.com/install/).
 
+**SP16:LIVE v3** uses a separate Linux 6.12 boot package. Follow the
+[SP16:LIVE v3 pre-release instructions](https://github.com/labestiaroot/sp16live/releases/tag/v0.1.0-hil.1).
+
 ## 3. Add the apps you want
 
 Download the SP-16 hardware build for each app, not the Linux desktop build or the source archive. If the
@@ -47,8 +50,9 @@ Verify release checksums where the project supplies them.
 | LiveSP16 | [Releases (including nightly builds)](https://github.com/labestiaroot/livesp16/releases) · [Install guide](https://github.com/labestiaroot/livesp16#install-on-the-instrument) | `livesp16` |
 | DriftOS | [Latest release](https://github.com/hdslave/DriftOS/releases/latest) · [Install guide](https://github.com/hdslave/DriftOS#run-on-the-sp-16) | `driftos` (already included in the stick ZIP) |
 | Track16 | [Latest release](https://github.com/oldwired/track16/releases/latest) · [Stick layout](https://github.com/oldwired/track16#the-stick) | `track16` |
+| SP-16 Tracker | [Latest release](https://github.com/adamcathersides/sp16-tracker/releases/latest) · [Install guide](https://github.com/adamcathersides/sp16-tracker#install-on-the-sp-16) | `sp16-tracker` |
 
-For example, a drive with all four apps can look like this. The apps are optional; install only the ones you use.
+A stick using the DriftOS 0.0.7 layout can look like this. Install only the apps you use.
 
 ```text
 USB flash drive (FAT32)/
@@ -57,12 +61,14 @@ USB flash drive (FAT32)/
 ├── livesp16                     optional app
 ├── driftos                      optional app
 ├── track16                      optional app
+├── sp16-tracker                 optional app
 ├── freesp16-data/               app projects, samples and settings
 ├── livesp16-data/               app projects, samples and settings
 ├── driftos-data/
 │   ├── driftos/                 app projects, samples and settings
 │   └── driftos-docs/            app documentation from the stick ZIP
 ├── track16-data/                app data
+├── sp16-tracker-data/           app projects, samples and settings
 ├── Plugins/                     optional compatible SP-16 plug-ins
 ├── PluginDocs/                  optional plug-in documentation
 ├── Presets/
@@ -75,8 +81,8 @@ Keep existing project and sample folders, including any stock `PIONEER DJ SAMPLE
 
 ### Plug-ins (optional)
 
-The DriftOS stick ZIP includes Anvil, Cortex Filter, Kerf, Machine, Reverie and Slink. Compatible SP-16 CLAP plug-ins
-from the [plug-in index](PLUGINS.md) can also be installed individually in `Plugins/` at the drive root.
+The DriftOS stick ZIP includes instruments and effects. See its `PLUGINS.txt` for the exact versions. Follow each
+release's instructions to install other SP-16 CLAP builds from the [plug-in index](PLUGINS.md) in `Plugins/`.
 Compatible hosts share that folder and `Presets/Plugins/`. See
 [DriftOS plug-in installation](https://github.com/hdslave/DriftOS#install-clap-plug-ins) for the
 host's instructions. Use the SP-16 builds, not macOS or Windows plug-ins.
@@ -92,7 +98,8 @@ host's instructions. Use the SP-16 builds, not macOS or Windows plug-ins.
 To change apps, save your project and use the current app's exit-to-boot-menu control. In DriftOS, hold
 **SHIFT + BACK** for 2 seconds. In DriftOS and LiveSP16, you can also use **UTILITY → SYSTEM → EXIT TO BOOTMENU**
 or hold **SHIFT + USB STOP** for 1.5 seconds.
-In Track16, use **SHIFT + BACK**. Choose the next app from the menu. If the current app has no return-to-menu
+In Track16, use **SHIFT + BACK**. In SP-16 Tracker, choose **UTILITY → SYSTEM → BOOT MENU**.
+Choose the next app from the menu. If the current app has no return-to-menu
 control, follow its safe shutdown instructions (for freesp16, use the rear **POWER** button with a current boot
 menu), then restart and insert the stick again.
 
@@ -104,10 +111,9 @@ running or writing a project.
 
 Back up the drive, then replace only the app's executable with its newer SP-16 build. Keep its filename the same
 so it finds its existing data folder. Keep the `*-data/` folders, your samples, `Plugins/` and presets unless you
-intend to update them separately. For DriftOS, the standalone `driftos` executable on the release page is intended
-for app-only updates, and DriftOS Setup can update a drive that already holds your library: it previews the files
-it will replace and backs them up first. On a Mac, never use Finder's **Replace** on a folder such as `driftos-data/`
-or `Plugins/`: it deletes that folder on the drive and everything in it.
+intend to update them separately. For the full DriftOS stick ZIP, use the
+[DriftOS update instructions](https://github.com/hdslave/DriftOS#update-a-stick) for your installed version. On a Mac, Finder's
+**Replace** deletes the entire destination folder, including anything already in `driftos-data/` or `Plugins/`.
 
 A stick set up with hdslaveOS-SP16 uses the older `hdslaveos-sp16` filenames. Follow the
 [upgrade steps](https://github.com/hdslave/DriftOS#upgrade-an-hdslaveos-sp16-stick) so DriftOS finds your
