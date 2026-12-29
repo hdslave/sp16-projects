@@ -2,7 +2,7 @@
 
 [Back to SP-16 Projects](README.md) · [Plug-in index](PLUGINS.md)
 
-Use one FAT32 USB flash drive to run freesp16, LiveSP16, DriftOS, Track16 and SP-16 Tracker on the Pioneer DJ
+Use one FAT32 USB flash drive to run DriftOS, freesp16, LiveSP16, SP-16 Tracker and Track16 on the Pioneer DJ
 TORAIZ SP-16. The community boot menu lets you choose between the apps on the stick. The instrument's stock firmware
 stays in place.
 
@@ -46,29 +46,29 @@ Verify release checksums where the project supplies them.
 
 | App | Download | File at the root of the drive |
 | --- | --- | --- |
+| DriftOS | [Latest release](https://github.com/hdslave/DriftOS/releases/latest) · [Install guide](https://github.com/hdslave/DriftOS#run-on-the-sp-16) | `driftos` (already included in the stick ZIP) |
 | freesp16 | [Latest release](https://github.com/freesp16/freesp16/releases/latest) · [Install guide](https://freesp16.github.io/install/hardware/) | `freesp16` |
 | LiveSP16 | [Releases (including nightly builds)](https://github.com/labestiaroot/livesp16/releases) · [Install guide](https://github.com/labestiaroot/livesp16#install-on-the-instrument) | `livesp16` |
-| DriftOS | [Latest release](https://github.com/hdslave/DriftOS/releases/latest) · [Install guide](https://github.com/hdslave/DriftOS#run-on-the-sp-16) | `driftos` (already included in the stick ZIP) |
-| Track16 | [Latest release](https://github.com/oldwired/track16/releases/latest) · [Stick layout](https://github.com/oldwired/track16#the-stick) | `track16` |
 | SP-16 Tracker | [Latest release](https://github.com/adamcathersides/sp16-tracker/releases/latest) · [Install guide](https://github.com/adamcathersides/sp16-tracker#install-on-the-sp-16) | `sp16-tracker` |
+| Track16 | [Latest release](https://github.com/oldwired/track16/releases/latest) · [Stick layout](https://github.com/oldwired/track16#the-stick) | `track16` |
 
 A stick using the DriftOS 0.0.7 layout can look like this. Install only the apps you use.
 
 ```text
 USB flash drive (FAT32)/
 ├── autoexec.bin                 one boot menu, required
+├── driftos                      optional app
 ├── freesp16                     optional app
 ├── livesp16                     optional app
-├── driftos                      optional app
-├── track16                      optional app
 ├── sp16-tracker                 optional app
-├── freesp16-data/               app projects, samples and settings
-├── livesp16-data/               app projects, samples and settings
+├── track16                      optional app
 ├── driftos-data/
 │   ├── driftos/                 app projects, samples and settings
 │   └── driftos-docs/            app documentation from the stick ZIP
-├── track16-data/                app data
+├── freesp16-data/               app projects, samples and settings
+├── livesp16-data/               app projects, samples and settings
 ├── sp16-tracker-data/           app projects, samples and settings
+├── track16-data/                app data
 ├── Plugins/                     optional compatible SP-16 plug-ins
 ├── PluginDocs/                  optional plug-in documentation
 ├── Presets/
