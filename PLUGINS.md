@@ -4,7 +4,7 @@
 
 ## Plug-ins that run on the SP-16
 
-These are 32-bit ARM (`armel`) CLAP plug-ins. Check the release instructions for your host. Some ZIPs unpack at the stick root. Others contain a `.clap` file and a companion folder to copy into `Plugins/`. DriftOS includes a selection on its stick ZIP and lists the bundled versions in `PLUGINS.txt`. [DriftOS plug-in setup](https://github.com/hdslave/DriftOS#install-clap-plug-ins) · [Host support for the sp16plugins standard](https://github.com/hdslave/sp16plugins/blob/main/docs/hosts.md)
+These are 32-bit ARM (`armel`) CLAP plug-ins. Check the release instructions for your host. Some ZIPs unpack at the stick root. Others contain a `.clap` file and a companion folder to copy into `Plugins/`. DriftOS includes a selection on its stick ZIP and lists the bundled versions in `PLUGINS.txt`. [DriftOS plug-in setup](https://github.com/hdslave/DriftOS#install-clap-plug-ins) · [Host support for the sp16plugins standard](https://github.com/PimpMySP16/sp16plugins/blob/main/docs/hosts.md)
 
 | Plug-in | By | What it does | SP-16 release |
 | --- | --- | --- | --- |
@@ -47,4 +47,4 @@ For existing projects, check the release notes before upgrading Fonic, Mist, PRO
 
 ## Make a plug-in
 
-Start with the [sp16plugins getting started guide](https://github.com/hdslave/sp16plugins/blob/main/docs/getting-started.md) for the template, ARM build, and conformance checks. [SH-1's README](https://github.com/freesp16/plugin-sh1#making-your-own-instrument-from-it) walks through making your own SP-16 instrument from its source.
+Start with the [sp16plugins getting started guide](https://github.com/PimpMySP16/sp16plugins/blob/main/docs/getting-started.md) for the template, ARM build, and conformance checks. [SH-1's README](https://github.com/freesp16/plugin-sh1#making-your-own-instrument-from-it) walks through making your own SP-16 instrument from its source.

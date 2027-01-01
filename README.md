@@ -21,7 +21,7 @@ These apps run from a USB stick and leave the unit's own software in place. Most
 
 ## Plug-ins for the SP-16
 
-These CLAP instruments and effects run inside compatible SP-16 host apps. Use the SP-16 build and follow its release instructions for placing the plug-in in `Plugins/`. [Host support](https://github.com/hdslave/sp16plugins/blob/main/docs/hosts.md) · [Plug-in index with exact versions](PLUGINS.md)
+These CLAP instruments and effects run inside compatible SP-16 host apps. Use the SP-16 build and follow its release instructions for placing the plug-in in `Plugins/`. [Host support](https://github.com/PimpMySP16/sp16plugins/blob/main/docs/hosts.md) · [Plug-in index with exact versions](PLUGINS.md)
 
 | Plug-in | By | What it does | Get it |
 | --- | --- | --- | --- |
@@ -71,9 +71,9 @@ These CLAP instruments and effects run inside compatible SP-16 host apps. Use th
 - **App template.** A starting point for your own SP-16 app on freesp16 v2's architecture. It drives the pads, keys, encoders, touch strip, screen, LEDs, audio outputs, DIN and USB MIDI, and the GPU. Archived (read-only). [Repository](https://github.com/freesp16/app-template) · [Releases](https://github.com/freesp16/app-template/releases)
 - **Community boot menu.** The launcher for community apps and the stock software on the SP-16 and DJS-1000. Archived (read-only) in December 2026; 1.3.0 is the last release. [Repository](https://github.com/freesp16/bootmenu) · [Releases](https://github.com/freesp16/bootmenu/releases)
 - **deck.** The hardware, board and OS layer of the SP-16 apps as one CMake package, for the SP-16, the Linux desktop, headless tests and Raspberry Pi 5. Archived (read-only). [Repository](https://github.com/freesp16/deck)
-- **newkernel.** A RAM-bootable Linux 6.12 port for the SP-16, used by the SP16:LIVE v3 hardware bring-up build. [Repository](https://github.com/labestiaroot/newkernel)
-- **sp16plugins.** An app-neutral CLAP specification, starter plug-in, and conformance kit for the SP-16. [Repository](https://github.com/hdslave/sp16plugins)
+- **newkernel.** A RAM-bootable Linux 6.12 port for the SP-16, used by the SP16:LIVE v3 hardware bring-up build. [Repository](https://github.com/PimpMySP16/newkernel)
+- **sp16plugins.** An app-neutral CLAP specification, starter plug-in, and conformance kit for the SP-16. [Repository](https://github.com/PimpMySP16/sp16plugins)
 
 ## Add a project
 
-Open an issue or send a pull request with the project's public link, what it does, and where it runs. For a plug-in, include the format and the SP-16 host or desktop DAW it uses, plus a release or build link. [Open an issue](https://github.com/hdslave/sp16-projects/issues/new) · [Plug-in index](PLUGINS.md)
+Open an issue or send a pull request with the project's public link, what it does, and where it runs. For a plug-in, include the format and the SP-16 host or desktop DAW it uses, plus a release or build link. [Open an issue](https://github.com/PimpMySP16/sp16-projects/issues/new) · [Plug-in index](PLUGINS.md)
